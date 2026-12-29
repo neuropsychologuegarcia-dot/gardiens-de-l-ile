@@ -27,3 +27,5 @@ const liberer=async()=>{const a=lireA();if(!a.m)return'';const x=await appel('li
 const IOS=()=>(/iP(hone|ad|od)/.test(navigator.userAgent)||/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)&&!navigator.standalone;
 const garde=()=>{if(MODE=='vente'&&!verrou()&&'serviceWorker'in navigator)navigator.serviceWorker.ready.then(r=>r.active?.postMessage('tout')).catch(()=>{})};
 if(MODE=='vente'&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(garde).catch(()=>{});
+/* mise à jour : si rien n'a encore été touché, la nouvelle version s'affiche toute seule ; sinon, à la prochaine ouverture */
+if(MODE=='vente'&&'serviceWorker'in navigator){let la=!!navigator.serviceWorker.controller,tch=0;addEventListener('pointerdown',()=>tch=1,true);addEventListener('keydown',()=>tch=1,true);navigator.serviceWorker.addEventListener('controllerchange',()=>{if(la&&!tch)location.reload();la=true});document.addEventListener('visibilitychange',()=>{if(!document.hidden)navigator.serviceWorker.getRegistration().then(r=>r?.update()).catch(()=>{})})}
