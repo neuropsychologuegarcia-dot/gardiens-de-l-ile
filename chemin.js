@@ -6,8 +6,8 @@ const PT={a:['Plutôt bien','Par moments seulement','Non, c\'était trop diffici
 /* a = réussite du pas, b = crises, i = pas, g = âge, enc = déjà plus fortes au point précédent */
 const PTR=(a,b,i,g,enc)=>b==3?(enc?"Les crises augmentent depuis plus d'une semaine. N'attendez plus : parlez-en au médecin de votre enfant ou à un psychologue."
   :g=='e'&&i==6?"Arrêtez le temps mort pour l'instant, et demandez conseil à un professionnel avant de le reprendre."
-  :a==2?"La semaine a été rude. Mettez ce pas en pause, et gardez seulement les bons moments ensemble. Parlez de ces crises à un professionnel."
+  :a==2?"La semaine a été rude. Mettez ce petit pas en pause, et gardez seulement les bons moments ensemble. Parlez de ces crises à un professionnel."
   :(i==4||i==5?"Quand on change sa façon de faire, la colère peut augmenter un peu au début, avant de redescendre. N'ajoutez rien de nouveau.":"Les crises ont été plus fortes cette semaine. N'ajoutez rien de nouveau.")+" S'il y a des coups, des menaces ou un danger, ou si cela continue, parlez-en à un professionnel sans attendre.")
- :a==2?"Ce pas était peut-être trop grand pour cette semaine. Gardez-le encore un peu, mais à un seul moment de la journée, le plus facile."
- :a==1?"C'est un vrai début : une habitude ne s'installe pas en sept jours. Vous pouvez garder ce pas une semaine de plus, ou passer au suivant."
- :"L'habitude commence à s'installer. Gardez-la, et passez au pas suivant quand vous le souhaitez.";
+ :a==2?"Ce petit pas était peut-être encore trop grand pour cette semaine. Gardez-le encore un peu, mais à un seul moment de la journée, le plus facile."
+ :a==1?"C'est un vrai début : une habitude ne s'installe pas en sept jours. Vous pouvez garder ce petit pas une semaine de plus, ou passer au suivant."
+ :"L'habitude commence à s'installer. Gardez-la, et passez au petit pas suivant quand vous le souhaitez.";
