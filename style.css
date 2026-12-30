@@ -141,3 +141,11 @@ footer{text-align:center;font-size:13.500px;color:var(--soft);padding:4px 8px 12
 .sem h2{font-size:25px;line-height:1.18}.sem .lab{font-weight:750}.sem .stars svg{width:32px}.lien{background:none;border:0;box-shadow:none;color:#5b3a1a;font:650 16px/1.3 "FT",Figtree,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0;justify-self:center}
 .no{font-weight:600}
 nav button{padding-left:0;padding-right:0}@media(max-width:345px){nav{padding-left:3px;padding-right:3px;grid-template-columns:1.125fr 1.125fr 80px 1.32fr .93fr}nav button{font-size:11px}}
+
+/* pourquoi ça explose */
+.pqt{margin:0 0 -4px}.pqt .vue{aspect-ratio:400/215}.pqt .vue .gens{width:42%}.soir{margin-top:11px;padding:11px 14px;border-radius:15px;background:#1d0d2f66;border-left:4px solid #45d3cf}.soir b{display:block;color:#7fe6e1;font-size:15.5px}
+.pqd summary{font:400 21px/1.2 var(--ti);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}.pqd summary::-webkit-details-marker{display:none}.pqd summary::after{content:"+";margin-left:auto;font:600 28px/1 "FT",sans-serif;color:var(--or2)}.pqd[open] summary::after{content:"–"}.card.blu .alt+p{margin-top:8px}
+.card.pqd{display:block;padding:9px 18px}.pqd[open]{padding-bottom:18px}.pqd[open] summary{margin-bottom:8px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.g3 .pic{padding:12px 6px;font-size:16px;line-height:1.15;min-height:108px;justify-content:stretch;text-align:center}.pqa{display:flex;gap:13px;align-items:center;font-size:17.5px;font-weight:600;line-height:1.3;padding:5px 0}.pqa .i{color:var(--or2)}.pqd2{display:grid;gap:11px}.pqd2 .say{font-size:22px;line-height:1.3}.pqn{display:flex;gap:9px;align-items:flex-start;font-size:15.5px;line-height:1.4;color:var(--soft);padding:0 4px}.pqn .i{width:21px;height:21px;color:#ff6b78;stroke-width:3;margin-top:1px}.pqn b{color:#ff9aa3}
+[data-a=back]{display:inline-flex;align-items:center;gap:7px}[data-a=back] .i{width:21px;height:21px;stroke-width:2.6}
+#cr .bar0 button{flex:none}#mn{font-size:15.5px}
