@@ -2,7 +2,7 @@
    Types : 9 NeuroWatt, 10 NeuroClock, 11 L'île des émotions, 12 libre (NeuroNoct), 13 Les gardiens de l'île, 14 le lot des deux îles.
    Gardé à part des notes : la fin de l'accès n'efface rien, et le mode crise reste ouvert.
    MODE : apercu = la version de Sophie, jamais bloquée ; vente = il faut un code. */
-const MODE='vente',ACHAT='https://payhip.com/b/N2jWM',PRIX='19,90 €',TYPES=[13,14],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='gardiens-ile-acces';
+const MODE='vente',ACHAT='https://payhip.com/b/N2jWM',PRIX='19,90 €',TYPES=[13,14,16,17],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='gardiens-ile-acces';
 let rouvre=()=>{};
 let SIM='',ac0={};
 const lireA=()=>{try{return JSON.parse(localStorage.getItem(KA))||{}}catch(e){return ac0}},ecrireA=a=>{ac0=a;try{localStorage.setItem(KA,JSON.stringify(a))}catch(e){}};
